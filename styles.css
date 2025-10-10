@@ -1,0 +1,237 @@
+html{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+.image-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width:50vh; 
+    background-image: url('https://images.unsplash.com/photo-1585202900225-6d3ac20a6962?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+    
+}
+
+@font-face{
+    font-family: 'Norse Bold';
+    src: url('https://cdn.statically.io/gh/TheOdinProject/theodinproject/efdc2888072f409e687d31dc580595dbe4fe0ff4/app/assets/fonts/Norse-Bold.otf') format('opentype');
+}
+
+.image2{
+    position:relative;
+    bottom:750px;
+    height:200px;
+    width:490px;
+    background-color: black;
+    opacity: 0.5;
+} 
+
+.header-img{
+    position:relative;
+    bottom:920px;
+    left:80px;
+    height:150px;
+    
+}
+
+.odin-text{
+    position:relative;
+    bottom:1140px;
+    left:200px;
+    font-family: 'Norse Bold', sans-serif;
+    color:white;
+    font-size:120px;
+    letter-spacing: 5px;
+    font-weight: 100;
+}
+.author{
+    position:relative;
+    bottom:680px;
+    left:150px;
+    font-family: Arial, sans-serif;
+    color:white;
+    font-size:12px;
+}
+
+
+a{
+    color:white;
+}
+
+.text{
+    position:relative;
+    bottom:1500px;
+    left:600px;
+    font-family: Arial, sans-serif;
+    color:black;
+    font-size:36px;
+}
+
+.text2{
+    position:relative;
+    bottom:1520px;
+    left:600px;
+    font-family: Arial, sans-serif;
+    color:black;
+    font-size:36px;
+}
+
+.form-container{
+    position:relative;
+    bottom:1500px;
+    left:400px;
+    width:1000px;
+    height:500px;
+    gap: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#first-name{
+    position: relative;
+    top: 80px;
+    left: 50px;
+    padding:10px;
+    width: 200px;
+}
+
+label[for="first-name"]{
+    position: relative;
+    top: 50px;
+    left: 140px;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+}
+
+#last-name{
+    position: relative;
+    top: 80px;
+    left: 50px;
+    padding:10px;
+    width: 200px;
+}
+
+label[for="last-name"]{
+    position: relative;
+    top: 50px;
+    left: 140px;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+}
+
+#email{
+    position: relative;
+    top: 225px;
+    right: 545px;
+    padding:10px;
+    width: 200px;
+}
+
+label[for="email"]{
+    position: relative;
+    top: 195px;
+    right: 490px;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+}
+
+#phone{
+    position: relative;
+    top: 185px;
+    left: 390px;
+    padding:10px;
+    width: 200px;
+}
+
+label[for="phone"]{
+    position: relative;
+    top: 195px;
+    right: 450px;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+}
+
+#password{
+    position: relative;
+    top: 320px;
+    right: 235px;
+    padding:10px;
+    width: 200px;
+}
+
+label[for="password"]{
+    position: relative;
+    top: 290px;
+    right: 150px;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+}
+
+#confirm-password{
+    position: relative;
+    top: 320px;
+    right: 300px;
+    padding:10px;
+    width: 200px;
+}
+
+label[for="confirm-password"]{
+    position: relative;
+    top: 290px;
+    right: 150px;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+}
+
+.form-text{
+    position: relative;
+    top: 30px;
+    left: 150px;
+    font-family: Arial, sans-serif;
+    font-size: 36px;
+}
+
+input:valid{
+    border: 2px solid green;
+}
+input:invalid{
+    border: 2px solid red;
+}
+
+button{
+    position: relative;
+    top: 350px;
+    left: 150px;
+    padding: 15px 50px;
+    font-size: 18px;
+    background-color: #596D48;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+    margin:20px;
+}
+
+.button-text{
+    position: relative;
+    top: 340px;
+    left: 170px;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+}
+
+form a{
+    color:#596D48;
+    position: relative;
+    top: 302px;
+    left: 385px;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+input{
+    border-radius: 10px;
+}
